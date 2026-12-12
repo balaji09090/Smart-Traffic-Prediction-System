@@ -1,0 +1,50 @@
+[
+    {
+        "horizon_minutes": 15,
+        "training_samples": 3471,
+        "testing_samples": 864,
+        "gradient_boosting": {
+            "MAE": 0.8242,
+            "RMSE": 1.1214,
+            "R2": 0.9313
+        },
+        "baseline": {
+            "MAE": 0.7351,
+            "RMSE": 1.0662,
+            "R2": 0.9379
+        },
+        "model_file": "C:\\Users\\Atharva\\OneDrive\\Desktop\\SMART-TRAFFIC-SYSTEM\\backend\\models\\gradient\\traffic_model_gradient_15min.joblib"
+    },
+    {
+        "horizon_minutes": 30,
+        "training_samples": 3173,
+        "testing_samples": 792,
+        "gradient_boosting": {
+            "MAE": 1.1242,
+            "RMSE": 1.5153,
+            "R2": 0.8694
+        },
+        "baseline": {
+            "MAE": 1.1793,
+            "RMSE": 1.673,
+            "R2": 0.8408
+        },
+        "model_file": "C:\\Users\\Atharva\\OneDrive\\Desktop\\SMART-TRAFFIC-SYSTEM\\backend\\models\\gradient\\traffic_model_gradient_30min.joblib"
+    },
+    {
+        "horizon_minutes": 60,
+        "training_samples": 2587,
+        "testing_samples": 648,
+        "gradient_boosting": {
+            "MAE": 1.8823,
+            "RMSE": 2.482,
+            "R2": 0.6152
+        },
+        "baseline": {
+            "MAE": 2.0061,
+            "RMSE": 2.8212,
+            "R2": 0.5028
+        },
+        "model_file": "C:\\Users\\Atharva\\OneDrive\\Desktop\\SMART-TRAFFIC-SYSTEM\\backend\\models\\gradient\\traffic_model_gradient_60min.joblib"
+    }
+]

@@ -1,0 +1,33 @@
+timestamp,route,location_role,location,latitude,longitude,temperature_c,humidity_percent,precipitation_mm,rain_mm,weather_code,wind_speed_kmh,visibility_m,is_day
+2026-11-13 13:10:12,Pune-Hinjewadi,origin,"Pune, Maharashtra, India",18.51957,73.85535,29.5,32,0.0,0.0,3,8.2,16300.0,1
+2026-11-13 13:10:15,Wakad-Hinjewadi,origin,"Wakad, Pune, Maharashtra, India",20.03901,76.68959,29.1,32,0.0,0.0,0,10.1,15020.0,1
+2026-11-13 13:10:17,Baner-Hinjewadi,origin,"Baner, Pune, Maharashtra, India",18.55855,73.77937,29.4,33,0.0,0.0,3,7.5,16320.0,1
+2026-11-13 13:10:20,Pune-Kharadi,origin,"Pune, Maharashtra, India",18.51957,73.85535,29.5,32,0.0,0.0,3,8.2,16300.0,1
+2026-11-13 13:10:21,Pune-Kharadi,destination,"Kharadi, Pune, Maharashtra, India",18.55432,73.94159,29.4,34,0.0,0.0,3,8.1,15980.0,1
+2026-11-13 13:10:23,Pune-Hadapsar,origin,"Pune, Maharashtra, India",18.51957,73.85535,29.5,32,0.0,0.0,3,8.2,16300.0,1
+2026-11-13 13:10:25,Pune-Hadapsar,destination,"Hadapsar, Pune, Maharashtra, India",18.51667,73.91667,29.4,34,0.0,0.0,3,8.1,15980.0,1
+2026-11-13 13:10:27,Kothrud-Shivajinagar,destination,"Shivajinagar, Pune, Maharashtra, India",19.16188,77.31111,30.5,29,0.0,0.0,0,11.6,13920.0,1
+2026-11-13 13:47:03,Pune-Hinjewadi,origin,"Pune, Maharashtra, India",18.51957,73.85535,29.8,30,0.0,0.0,3,8.3,16340.0,1
+2026-11-13 13:47:04,Pune-Hinjewadi,destination,"Hinjawadi Phase 1, Pune, Maharashtra, India",18.59342,73.72985,30.2,30,0.0,0.0,3,6.5,16280.0,1
+2026-11-13 13:47:06,Wakad-Hinjewadi,origin,"Wakad, Pune, Maharashtra, India",20.03901,76.68959,29.4,31,0.0,0.0,0,10.5,15100.0,1
+2026-11-13 13:47:06,Wakad-Hinjewadi,destination,"Hinjawadi Phase 1, Pune, Maharashtra, India",18.59342,73.72985,30.2,30,0.0,0.0,3,6.5,16280.0,1
+2026-11-13 13:47:08,Baner-Hinjewadi,origin,"Baner, Pune, Maharashtra, India",18.55855,73.77937,29.8,31,0.0,0.0,3,7.4,16360.0,1
+2026-11-13 13:47:08,Baner-Hinjewadi,destination,"Hinjawadi Phase 1, Pune, Maharashtra, India",18.59342,73.72985,30.2,30,0.0,0.0,3,6.5,16280.0,1
+2026-11-13 13:47:10,Pune-Kharadi,origin,"Pune, Maharashtra, India",18.51957,73.85535,29.8,30,0.0,0.0,3,8.3,16340.0,1
+2026-11-13 13:47:11,Pune-Kharadi,destination,"Kharadi, Pune, Maharashtra, India",18.55432,73.94159,29.8,32,0.0,0.0,3,8.4,16040.0,1
+2026-11-13 13:47:12,Pune-Hadapsar,origin,"Pune, Maharashtra, India",18.51957,73.85535,29.8,30,0.0,0.0,3,8.3,16340.0,1
+2026-11-13 13:47:14,Pune-Hadapsar,destination,"Hadapsar, Pune, Maharashtra, India",18.51667,73.91667,29.8,32,0.0,0.0,3,8.4,16040.0,1
+2026-11-13 13:47:14,Kothrud-Shivajinagar,origin,"Kothrud, Pune, Maharashtra, India",18.5072618,73.8056676,29.8,31,0.0,0.0,3,7.4,16360.0,1
+2026-11-13 13:47:16,Kothrud-Shivajinagar,destination,"Shivajinagar, Pune, Maharashtra, India",19.16188,77.31111,30.7,29,0.0,0.0,0,12.1,13920.0,1
+2026-11-14 18:31:49,Pune-Hinjewadi,origin,"Pune, Maharashtra, India",18.51957,73.85535,26.1,25,0.0,0.0,3,6.6,16280.0,0
+2026-11-14 18:31:50,Pune-Hinjewadi,destination,"Hinjawadi Phase 1, Pune, Maharashtra, India",18.59342,73.72985,25.8,31,0.0,0.0,3,4.0,16220.0,0
+2026-11-14 18:31:51,Wakad-Hinjewadi,origin,"Wakad, Pune, Maharashtra, India",20.03901,76.68959,25.2,36,0.0,0.0,0,7.6,15120.0,0
+2026-11-14 18:31:52,Wakad-Hinjewadi,destination,"Hinjawadi Phase 1, Pune, Maharashtra, India",18.59342,73.72985,25.8,31,0.0,0.0,3,4.0,16220.0,0
+2026-11-14 18:31:53,Baner-Hinjewadi,origin,"Baner, Pune, Maharashtra, India",18.55855,73.77937,25.2,36,0.0,0.0,3,2.1,16300.0,0
+2026-11-14 18:31:54,Baner-Hinjewadi,destination,"Hinjawadi Phase 1, Pune, Maharashtra, India",18.59342,73.72985,25.8,31,0.0,0.0,3,4.0,16220.0,0
+2026-11-14 18:31:56,Pune-Kharadi,origin,"Pune, Maharashtra, India",18.51957,73.85535,26.1,25,0.0,0.0,3,6.6,16280.0,0
+2026-11-14 18:31:57,Pune-Kharadi,destination,"Kharadi, Pune, Maharashtra, India",18.55432,73.94159,25.7,27,0.0,0.0,3,8.2,16000.0,0
+2026-11-14 18:31:59,Pune-Hadapsar,origin,"Pune, Maharashtra, India",18.51957,73.85535,26.1,25,0.0,0.0,3,6.6,16280.0,0
+2026-11-14 18:32:01,Pune-Hadapsar,destination,"Hadapsar, Pune, Maharashtra, India",18.51667,73.91667,25.7,27,0.0,0.0,3,8.2,16000.0,0
+2026-11-14 18:32:01,Kothrud-Shivajinagar,origin,"Kothrud, Pune, Maharashtra, India",18.5072618,73.8056676,25.2,36,0.0,0.0,3,2.1,16300.0,0
+2026-11-14 18:32:03,Kothrud-Shivajinagar,destination,"Shivajinagar, Pune, Maharashtra, India",19.16188,77.31111,27.3,37,0.0,0.0,0,10.7,13880.0,0

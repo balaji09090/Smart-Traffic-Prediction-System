@@ -1,0 +1,50 @@
+[
+    {
+        "horizon_minutes": 15,
+        "training_samples": 3471,
+        "testing_samples": 864,
+        "random_forest": {
+            "MAE": 0.8413,
+            "RMSE": 1.1406,
+            "R2": 0.929
+        },
+        "baseline": {
+            "MAE": 0.7351,
+            "RMSE": 1.0662,
+            "R2": 0.9379
+        },
+        "model_file": "C:\\Users\\Atharva\\OneDrive\\Desktop\\SMART-TRAFFIC-SYSTEM\\backend\\models\\traffic_model_15min.joblib"
+    },
+    {
+        "horizon_minutes": 30,
+        "training_samples": 3173,
+        "testing_samples": 792,
+        "random_forest": {
+            "MAE": 1.4388,
+            "RMSE": 1.8753,
+            "R2": 0.8
+        },
+        "baseline": {
+            "MAE": 1.1793,
+            "RMSE": 1.673,
+            "R2": 0.8408
+        },
+        "model_file": "C:\\Users\\Atharva\\OneDrive\\Desktop\\SMART-TRAFFIC-SYSTEM\\backend\\models\\traffic_model_30min.joblib"
+    },
+    {
+        "horizon_minutes": 60,
+        "training_samples": 2587,
+        "testing_samples": 648,
+        "random_forest": {
+            "MAE": 2.1914,
+            "RMSE": 2.8361,
+            "R2": 0.4976
+        },
+        "baseline": {
+            "MAE": 2.0061,
+            "RMSE": 2.8212,
+            "R2": 0.5028
+        },
+        "model_file": "C:\\Users\\Atharva\\OneDrive\\Desktop\\SMART-TRAFFIC-SYSTEM\\backend\\models\\traffic_model_60min.joblib"
+    }
+]
