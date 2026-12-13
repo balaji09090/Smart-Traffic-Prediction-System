@@ -223,7 +223,12 @@ async def general_exception_handler(request: Request, exc: Exception) -> JSONRes
 
     # Log the full exception for debugging
     import logging
-    logging.exception("Unhandled exception occurred")
+    logging.error(
+    "Unhandled exception occurred: %s: %s",
+    type(exc).__name__,
+    str(exc),
+    exc_info=(type(exc), exc, exc.__traceback__)
+)
 
     return JSONResponse(
         status_code=status.HTTP_500_INTERNAL_SERVER_ERROR,
